@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plan de Viaje a Italia con Papá — Opción A + Florencia</title>
+<style>
+  :root{
+    --cream:#FBF8F2; --ink:#2C1810; --gold:#B7950B;
+    --a-color:#C0532D; --a-bg:#F7ECE3;
+    --b-color:#1F618D; --b-bg:#EAF2F8;
+    --it-green:#008C45; --it-white:#F4F5F0; --it-red:#CD212A;
+  }
+  * { box-sizing: border-box; }
+  body{ margin:0; font-family: Georgia,"Palatino Linotype","Times New Roman",serif; background: var(--cream); color: var(--ink); line-height:1.6; }
+  h1,h2,h3,h4{ font-family:"Palatino Linotype",Georgia,serif; letter-spacing:.02em; margin:0 0 .3em; }
+  .hero{ text-align:center; padding: 3.5em 1.5em 2.5em; background: linear-gradient(180deg, #2C1810 0%, #4A2C1D 100%); color: var(--it-white); }
+  .hero h1{ font-size: 2.2em; color:#F3E3B3; margin-bottom:.2em; }
+  .hero p{ font-size:1.05em; max-width:700px; margin:0 auto; opacity:.92; }
+  .flagbar{ display:flex; justify-content:center; margin-top:1.5em; height:8px; width:180px; margin-left:auto; margin-right:auto; border-radius:6px; overflow:hidden; }
+  .flagbar div{ flex:1; }
+  .flagbar .g{ background: var(--it-green);} .flagbar .w{ background: var(--it-white);} .flagbar .r{ background: var(--it-red);}
+
+  .livebanner{ background:#E9F7EF; border:2px solid #1E8449; color:#17522E; padding:1.1em 1.4em; margin:1.5em auto; max-width:900px; border-radius:10px; font-size:.92em; }
+
+  nav{ position: sticky; top:0; z-index:50; background: var(--ink); display:flex; flex-wrap:wrap; justify-content:center; gap: .3em 0; padding:.6em 1em; box-shadow:0 2px 10px rgba(0,0,0,.25); }
+  nav a{ color:#F3E3B3; text-decoration:none; font-size:.8em; padding:.5em .85em; border-radius: 20px; white-space:nowrap; }
+  nav a:hover{ background: rgba(255,255,255,.12); }
+
+  main{ max-width:1000px; margin: 0 auto; padding: 0 1.2em; }
+  section{ padding: 2.6em 0; border-bottom: 1px solid rgba(0,0,0,.06); }
+  section:last-child{ border-bottom:none; }
+  .subtitle-tag{ display:inline-block; font-size:.75em; letter-spacing:.08em; text-transform:uppercase; background: var(--ink); color:#F3E3B3; padding:.3em .9em; border-radius: 20px; margin-bottom:.6em; }
+
+  table{ width:100%; border-collapse: collapse; margin-top:1em; font-size:.92em; background:#fff; box-shadow:0 4px 18px rgba(0,0,0,.06); border-radius:10px; overflow:hidden; }
+  th, td{ padding: .7em .9em; text-align:left; border-bottom:1px solid #eee; vertical-align:top; }
+  th{ background: var(--ink); color:#F3E3B3; font-weight:normal; }
+  tr:nth-child(even) td{ background:#fafafa; }
+  td.rec{ font-weight:bold; }
+  .pick{ display:inline-block; background: var(--gold); color:#fff; font-size:.72em; padding:.15em .55em; border-radius:10px; margin-left:.4em; }
+
+  .datebox{ border-radius:14px; padding:1.4em 1.6em; margin-bottom:1em; box-shadow:0 4px 16px rgba(0,0,0,.07); }
+  .datebox.long{ background: var(--a-bg); border-left:6px solid var(--a-color); }
+  .datebox.short{ background: var(--b-bg); border-left:6px solid var(--b-color); }
+  .datebox h3{ margin-bottom:.3em; }
+
+  .valuebox{ background:#FFF6E0; border-left:5px solid var(--gold); border-radius:8px; padding:.9em 1.1em; margin-top:.9em; font-size:.9em; }
+
+  .section-long h2, .section-long .subtitle-tag{ color: var(--a-color); }
+  .section-short h2, .section-short .subtitle-tag{ color: var(--b-color); }
+  .section-long .subtitle-tag{ background: var(--a-color); color:#fff; }
+  .section-short .subtitle-tag{ background: var(--b-color); color:#fff; }
+
+  .day{ background:#fff; border-radius:12px; padding:1.3em 1.6em; margin-bottom:1em; box-shadow:0 3px 14px rgba(0,0,0,.06); border-left:5px solid var(--gold); }
+  .day h4{ font-size:1.05em; color:var(--a-color); margin-bottom:.4em; }
+  .day p{ margin:.3em 0; font-size:.95em; }
+  .day .dinner{ font-size:.88em; opacity:.8; margin-top:.5em; }
+  .tagicon{ display:inline-block; font-size:.78em; background:#F3E3B3; color:var(--ink); padding:.1em .55em; border-radius:8px; margin-right:.3em; }
+
+  .experience{ background:#fff; border-radius:12px; padding:1.2em 1.5em; margin-bottom:1em; box-shadow:0 3px 14px rgba(0,0,0,.05); border-left:5px solid var(--b-color); }
+  .experience h4{ color:var(--b-color); margin-bottom:.4em; }
+
+  .diffbox{ background: var(--b-bg); border-left:5px solid var(--b-color); border-radius:10px; padding:1.1em 1.4em; margin-top:1em; font-size:.92em; }
+  .diffbox ul{ margin:.5em 0 0; padding-left:1.2em; }
+
+  ul.plain{ margin-top:1em; padding-left:1.3em; }
+  ul.plain li{ margin-bottom:.5em; }
+  footer{ text-align:center; padding:2.2em 1em 2.8em; font-size:.82em; opacity:.65; }
+  @media (max-width:760px){ table{ font-size:.82em; } th, td{ padding:.5em .6em;} }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <h1>Plan de Viaje a Italia con Papá</h1>
+  <p>Imperio Romano + Renacimiento Médici — Roma · Bahía de Nápoles · Florencia<br>Versión larga (13-14 días) y versión compacta (10-11 días)</p>
+  <div class="flagbar"><div class="g"></div><div class="w"></div><div class="r"></div></div>
+</header>
+
+<div class="livebanner">
+  <strong>🔎 Plan armado con investigación en vivo</strong> (26-27 dic 2026). Esta versión está pensada para compartir la experiencia completa — qué vamos a ver, por qué elegimos cada lugar — sin entrar en números. No incluye precios.
+</div>
+
+<nav>
+  <a href="#porque">Por qué esta ruta</a>
+  <a href="#fechas">Fechas</a>
+  <a href="#itinerario-largo">Itinerario 13-14 días</a>
+  <a href="#itinerario-corto">Versión compacta</a>
+  <a href="#experiencias">Experiencias clave</a>
+  <a href="#vuelos">Vuelos</a>
+  <a href="#hoteles">Hoteles</a>
+  <a href="#reservas">Reservas y tips</a>
+</nav>
+
+<main>
+
+  <section id="porque">
+    <span class="subtitle-tag">La idea detrás del viaje</span>
+    <h2>Por qué esta ruta</h2>
+    <p>Esta ruta cuenta la historia de "dos imperios". Primero, Roma: el centro político y de ingeniería del Imperio Romano — el Coliseo, el Foro, el Vaticano. Después, Florencia: cómo esa herencia romana fue redescubierta y reinventada mil años después durante el Renacimiento, financiada por una familia de banqueros — los Médici — que terminó gobernando la ciudad. En el medio, la Bahía de Nápoles nos da la ventana más intacta que existe a la vida romana cotidiana: Pompeya y Herculano, ciudades enteras congeladas en el tiempo por la erupción del Vesubio en el año 79 d.C.</p>
+    <p>Es un viaje pensado para ir despacio y con guías buenos en los sitios grandes (Coliseo, Vaticano, Pompeya) — son lugares donde un guía hace la diferencia entre "ruinas bonitas" y realmente entender qué se está viendo. El resto de los días son más libres, caminando y comiendo bien.</p>
+  </section>
+
+  <section id="fechas">
+    <span class="subtitle-tag">Fechas recomendadas</span>
+    <h2>Cuándo viajar</h2>
+    <p>Octubre 2026 es el mes elegido: clima agradable, y mucho menos calor y multitudes que en verano o incluso que septiembre — según lo que encontramos investigando, suele ser el mes más conveniente para volar Chicago–Roma. Las fechas de ejemplo abajo están alineadas para que un día en Roma caiga en fin de semana, porque la Domus Aurea solo abre sábados y domingos.</p>
+
+    <div class="datebox long">
+      <h3>Versión larga (13-14 días)</h3>
+      <p><strong>Ejemplo:</strong> miércoles 7 de octubre → martes 20 de octubre de 2026.<br>
+      Salida de Chicago: martes 6 de oct (vuelo nocturno) · Llegada a Roma: miércoles 7 de oct.</p>
+    </div>
+    <div class="datebox short">
+      <h3>Versión compacta (10-11 días)</h3>
+      <p><strong>Ejemplo:</strong> martes 6 de octubre → sábado 17 de octubre de 2026.<br>
+      Salida de Chicago: lunes 5 de oct (vuelo nocturno) · Llegada a Roma: martes 6 de oct.</p>
+    </div>
+    <p style="font-size:.9em; opacity:.8;">Ambas fechas se pueden correr ±1-2 semanas manteniendo el mismo día de la semana de salida. Con flexibilidad total, conviene incluso empujar hacia fines de octubre.</p>
+  </section>
+
+  <section id="itinerario-largo" class="section-long">
+    <span class="subtitle-tag">Día a día — ritmo cómodo</span>
+    <h2>Versión larga (13-14 días)</h2>
+    <p style="font-size:.95em;">Roma 5 días · Bahía de Nápoles 3 días · Florencia 4 días · excursión a Siena o Chianti 1 día.</p>
+
+    <div class="day">
+      <h4>Día 1 — Llegada a Roma</h4>
+      <p>Check-in y descanso tras el vuelo. Por la tarde/noche, primer paseo de aclimatación entre la Fontana di Trevi, el Panteón y Piazza Navona — la mejor manera de "aterrizar" en la ciudad antes de empezar en serio.</p>
+      <p class="dinner">Cena sugerida: Armando al Pantheon (trattoria clásica romana) o Roscioli (famosa por su carbonara).</p>
+    </div>
+    <div class="day">
+      <h4>Día 2 — Coliseo, Foro Romano, Palatino</h4>
+      <p><span class="tagicon">🎫 tour privado</span>Bajamos al <strong>Subterráneo del Coliseo</strong> — las cámaras donde esperaban gladiadores y animales antes de subir por trampillas a la arena — y pisamos el <strong>piso de la arena</strong> reconstruido, algo que no se ve desde las gradas normales. Por la tarde, el Foro Romano y el Palatino: el centro de gobierno del imperio y la colina donde vivían los emperadores.</p>
+      <p class="dinner">Cena sugerida: Ristorante Nerone, a dos cuadras del Coliseo.</p>
+    </div>
+    <div class="day">
+      <h4>Día 3 — Museos Vaticanos, Capilla Sixtina, San Pedro</h4>
+      <p><span class="tagicon">🎫 entrada temprana</span>Entramos antes de que abran al público general, para ver la Capilla Sixtina sin el apretujón de mediodía. <span class="tagicon">✨ único</span>Si logramos reservarlo con meses de anticipación, el <strong>Tour Scavi</strong> baja a la necrópolis romana bajo la Basílica de San Pedro, hasta el sitio que se cree es la tumba del apóstol — cupos muy limitados, pero es de las experiencias más especiales de todo el viaje.</p>
+      <p class="dinner">Cena sugerida: zona Borgo/Prati, cerca del Vaticano.</p>
+    </div>
+    <div class="day">
+      <h4>Día 4 — Capitolinos, Panteón, Mercados de Trajano, Termas de Caracalla</h4>
+      <p>Museos Capitolinos y el interior del Panteón. Luego los Mercados y la Columna de Trajano, y las Termas de Caracalla. <span class="tagicon">✨ único</span><strong>Domus Aurea</strong> (la Casa Dorada de Nerón) — tour con realidad virtual superpuesta sobre las ruinas, que reconstruye cómo se veía el palacio original. Solo abre fines de semana.</p>
+      <p class="dinner">Cena sugerida: Trattoria da Enzo al 29, en Trastevere.</p>
+    </div>
+    <div class="day">
+      <h4>Día 5 — Ostia Antica + Vía Apia / Catacumbas</h4>
+      <p>Un tren corto nos lleva a <strong>Ostia Antica</strong>, el antiguo puerto de Roma — una ciudad romana completa y sorprendentemente intacta, con muchos menos turistas que el Foro. Con guía, se entiende de verdad cómo funcionaba una ciudad romana entera (mercados, termas, teatro, viviendas). Por la tarde, la Vía Apia Antica y las Catacumbas (San Calisto o San Sebastián).</p>
+      <p class="dinner">Cena de despedida de Roma.</p>
+    </div>
+    <div class="valuebox">💡 Hoteles sugeridos en Roma: <strong>Hotel Nerva</strong> (boutique, a pasos del Foro Romano) o <strong>Albergo del Senato</strong> (frente al Panteón, con terraza).</div>
+
+    <div class="day">
+      <h4>Día 6 — Viaje a la Bahía de Nápoles</h4>
+      <p>Tren de alta velocidad Roma→Nápoles (~1h10). Nos instalamos en Sorrento por las vistas y la tranquilidad — Pompeya y Herculano quedan a 30-40 min en el tren Circumvesuviana. Tarde libre para caminar por el centro de Sorrento.</p>
+      <p class="dinner">Cena sugerida: Ristorante O'Parrucchiano La Favorita, en un jardín histórico de Sorrento.</p>
+    </div>
+    <div class="day">
+      <h4>Día 7 — Pompeya (día completo)</h4>
+      <p><span class="tagicon">🎫 guía arqueólogo</span>Pompeya es enorme — una ciudad romana entera congelada por la erupción del Vesubio en el 79 d.C., con calles, casas, tiendas y frescos originales. <span class="tagicon">✨ único</span>La <strong>Villa de los Misterios</strong> conserva uno de los ciclos de frescos más impresionantes del mundo antiguo. Un buen guía es la diferencia entre ver "ruinas" y entender quién vivía dónde y qué significaba cada mural.</p>
+      <p class="dinner">Cena sugerida: Trattoria da Gemma, Sorrento.</p>
+    </div>
+    <div class="day">
+      <h4>Día 8 — Herculano + Museo Arqueológico de Nápoles</h4>
+      <p>Herculano es más chico que Pompeya pero está aún mejor conservado — se mantienen pisos superiores, madera original y hasta muebles carbonizados. Luego, el Museo Arqueológico de Nápoles, que tiene los mosaicos y frescos originales que sacaron de Pompeya — ahí es donde "cierra" todo lo que vimos en el sitio.</p>
+      <p class="dinner">Almuerzo en Nápoles: L'Antica Pizzeria da Michele, la pizzería histórica donde nació la pizza napolitana.</p>
+    </div>
+    <div class="valuebox">💡 Hoteles sugeridos en Sorrento: <strong>Hotel Minerva</strong> (vistas al mar desde el acantilado) o <strong>Hotel Antiche Mura</strong> (céntrico).</div>
+
+    <div class="day">
+      <h4>Día 9 — Viaje a Florencia</h4>
+      <p>Tren directo Nápoles→Florencia (~3h). Por la tarde, primer vistazo al Duomo (la cúpula de Brunelleschi, una hazaña de ingeniería que inspiró a los arquitectos del Renacimiento) y el Baptisterio.</p>
+      <p class="dinner">Cena sugerida: All'Antico Vinaio (schiacciate famosas, informal).</p>
+    </div>
+    <div class="day">
+      <h4>Día 10 — Galería Uffizi + Palazzo Vecchio</h4>
+      <p><span class="tagicon">🎫 entrada sin fila</span>Los Uffizi guardan la colección de arte propia de los Médici — Botticelli, Miguel Ángel, Leonardo. Por la tarde, el Palazzo Vecchio, la sede del poder político de los Médici, y la Piazza della Signoria.</p>
+      <p class="dinner">Cena sugerida: Buca Mario, restaurante histórico en un sótano.</p>
+    </div>
+    <div class="day">
+      <h4>Día 11 — Capillas de los Médici + Academia + Corredor Vasari</h4>
+      <p>Las Capillas de los Médici en San Lorenzo guardan las tumbas que Miguel Ángel diseñó para los duques Médici. La Galería de la Academia tiene al David original. <span class="tagicon">✨ único</span>El <strong>Corredor Vasari</strong> es el pasadizo secreto elevado que los Médici construyeron sobre el Ponte Vecchio para ir del Palazzo Vecchio al Palazzo Pitti sin cruzarse con la gente de la calle — una pieza genuina de la historia Médici, no solo un mirador bonito.</p>
+      <p class="dinner">Cena sugerida: Trattoria Mario para almuerzo (no acepta reservas, llegar temprano) o una trattoria del Oltrarno para la cena.</p>
+    </div>
+    <div class="day">
+      <h4>Día 12 — Palacio Pitti + Jardines de Bóboli + Oltrarno</h4>
+      <p>El Palacio Pitti fue la residencia más grande y grandiosa de los Médici en sus años finales. Los Jardines de Bóboli son enormes y dan una vista distinta de la ciudad. Por la tarde, el barrio artesanal de Oltrarno — talleres de cuero y papel florentino que siguen funcionando como hace siglos.</p>
+      <p class="dinner">Cena en una osteria tradicional del Oltrarno.</p>
+    </div>
+    <div class="day">
+      <h4>Día 13 — Excursión a Siena o Chianti</h4>
+      <p>Opción 1: <strong>Siena</strong>, la gran rival gótica de Florencia — la Piazza del Campo y la historia del Palio. Opción 2: <strong>Chianti</strong>, con <span class="tagicon">✨ único</span>cata de vinos en una bodega de la región.</p>
+    </div>
+    <div class="day">
+      <h4>Día 14 — Salida</h4>
+      <p>Vuelo internacional desde Florencia/Pisa, o tren a Roma (~1.5h) para salir desde Fiumicino, con más opciones de vuelos directos.</p>
+    </div>
+    <div class="valuebox">💡 Hoteles sugeridos en Florencia: <strong>Hotel Brunelleschi</strong> (construido sobre una torre medieval, muy central) o <strong>Hotel Pendini</strong> (clásico, en Piazza della Repubblica).</div>
+  </section>
+
+  <section id="itinerario-corto" class="section-short">
+    <span class="subtitle-tag">Misma ruta, ritmo más intenso</span>
+    <h2>Versión compacta (10-11 días)</h2>
+    <p style="font-size:.95em;">Roma 4 días · Bahía de Nápoles 2 días · Florencia 4 días. Mismos destinos y las mismas experiencias clave (Coliseo Subterráneo, Vaticano, Pompeya, Uffizi, Corredor Vasari), comprimidas en menos días.</p>
+    <div class="diffbox">
+      <strong>Qué cambia frente a la versión larga:</strong>
+      <ul>
+        <li>Se combinan Capitolinos/Panteón/Caracalla con la Vía Apia en un solo día, y se omite Ostia Antica.</li>
+        <li>Herculano se visita en media mañana antes de viajar a Florencia el mismo día (sin la tarde completa en el Museo Arqueológico de Nápoles).</li>
+        <li>Se quita la excursión a Siena/Chianti.</li>
+        <li>Se agrega un día libre al final en Florencia como colchón de contingencia — para imprevistos, compras finales, o repetir algo que valió la pena.</li>
+        <li>Solo una noche en Sorrento en vez de tres.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="experiencias">
+    <span class="subtitle-tag">Las experiencias que hacen este viaje distinto</span>
+    <h2>Qué vamos a ver y vivir</h2>
+
+    <div class="experience">
+      <h4>🎫 Coliseo — Subterráneo + Piso de Arena</h4>
+      <p>Acceso especial solo disponible con guía: bajamos a las cámaras subterráneas donde esperaban gladiadores y animales antes de subir por trampillas mecánicas hasta la arena, y luego pisamos la arena reconstruida — una perspectiva que el 95% de los visitantes nunca ve desde las gradas.</p>
+    </div>
+    <div class="experience">
+      <h4>✨ Tour Scavi del Vaticano</h4>
+      <p>Descenso a la necrópolis romana excavada bajo la Basílica de San Pedro, hasta el sitio que la Iglesia identifica como la tumba del apóstol Pedro. Cupos extremadamente limitados — si no llegamos a reservarlo a tiempo, el día del Vaticano sigue siendo espectacular sin él.</p>
+    </div>
+    <div class="experience">
+      <h4>✨ Domus Aurea</h4>
+      <p>La Casa Dorada de Nerón, hoy en ruinas bajo tierra, con un tour que usa realidad virtual para reconstruir visualmente cómo se veían los salones originales mientras caminamos por ellos. Solo abre fines de semana.</p>
+    </div>
+    <div class="experience">
+      <h4>🎫 Ostia Antica</h4>
+      <p>El antiguo puerto de Roma: una ciudad romana entera y sorprendentemente intacta — mercados, termas, teatro, viviendas — con mucha menos gente que el Foro. Con guía se entiende cómo funcionaba de verdad una ciudad romana completa, no solo un templo o un monumento suelto.</p>
+    </div>
+    <div class="experience">
+      <h4>🎫 Pompeya + Villa de los Misterios</h4>
+      <p>Una ciudad entera congelada por la erupción del Vesubio del año 79 d.C. — calles con huellas de carretas, panaderías, casas con frescos intactos. La Villa de los Misterios guarda uno de los ciclos de pintura mural más impresionantes de toda la antigüedad.</p>
+    </div>
+    <div class="experience">
+      <h4>Herculano + Museo Arqueológico de Nápoles</h4>
+      <p>Herculano es más chico que Pompeya pero está mejor conservado: sobreviven pisos superiores, vigas de madera original, hasta muebles carbonizados. El museo de Nápoles tiene los mosaicos y frescos reales que se sacaron de Pompeya — el complemento que le da contexto a todo lo que se vio en el sitio.</p>
+    </div>
+    <div class="experience">
+      <h4>Galería Uffizi</h4>
+      <p>La colección de arte personal de los Médici: Botticelli (El Nacimiento de Venus), Miguel Ángel, Leonardo. Uno de los museos más visitados del mundo — vale la pena entrar sin fila.</p>
+    </div>
+    <div class="experience">
+      <h4>Capillas de los Médici + Galería de la Academia</h4>
+      <p>Las tumbas que Miguel Ángel diseñó para los duques Médici, con sus esculturas alegóricas del Día y la Noche. En la Academia, el David original de Miguel Ángel — mucho más imponente en persona que en cualquier foto.</p>
+    </div>
+    <div class="experience">
+      <h4>✨ Corredor Vasari</h4>
+      <p>El pasadizo secreto elevado que los Médici construyeron sobre el Ponte Vecchio para moverse entre el Palazzo Vecchio y el Palazzo Pitti sin mezclarse con la gente de la calle. Reabierto al público con reservas muy limitadas — una pieza genuina de la historia de poder de los Médici, no solo un mirador con buena vista.</p>
+    </div>
+    <div class="experience">
+      <h4>Palacio Pitti + Jardines de Bóboli</h4>
+      <p>La residencia más grande y lujosa de los Médici en sus años de mayor poder, con jardines enormes que dan una vista completamente distinta de Florencia que la que se ve desde el centro.</p>
+    </div>
+    <div class="experience">
+      <h4>Siena o Chianti (día de excursión, versión larga)</h4>
+      <p>Siena — la gran ciudad-estado rival de Florencia en la Edad Media, con la Piazza del Campo y la historia de El Palio. O una tarde de cata de vinos en una bodega del campo de Chianti.</p>
+    </div>
+  </section>
+
+  <section id="vuelos">
+    <span class="subtitle-tag">Vuelos desde Chicago (ORD)</span>
+    <h2>Chicago → Roma (FCO)</h2>
+    <table>
+      <tr><th>Opción</th><th>Ruta</th><th>Duración aprox.</th><th>Notas</th></tr>
+      <tr><td class="rec">United (directo) <span class="pick">Recomendado</span></td><td>ORD → FCO sin escalas</td><td>~10h</td><td>Vuelo directo, la opción más cómoda para viajar con papá. Conviene estar atentos a promociones — hemos visto ofertas reales para esta ruta.</td></tr>
+      <tr><td>TAP Air Portugal</td><td>ORD → LIS → FCO</td><td>~14-16h</td><td>Vale la pena cotizar como alternativa.</td></tr>
+      <tr><td>Lufthansa / Austrian</td><td>ORD → FRA o MUC → FCO</td><td>~13-15h</td><td>Alternativa con escala en Europa.</td></tr>
+      <tr><td>British Airways</td><td>ORD → LHR → FCO</td><td>~13-15h</td><td>Alternativa con escala en Europa.</td></tr>
+      <tr><td>Air France / KLM</td><td>ORD → CDG o AMS → FCO</td><td>~13-16h</td><td>Alternativa con escala en Europa.</td></tr>
+    </table>
+    <p style="font-size:.92em;"><strong>Salida abierta (open-jaw):</strong> entrar por Roma y salir por Florencia/Pisa es otra posibilidad — evaluaremos ambas al cotizar. Volver a Roma en tren (1.5h) para el vuelo de salida suele tener más opciones directas.</p>
+  </section>
+
+  <section id="hoteles">
+    <span class="subtitle-tag">Hoteles por ciudad</span>
+    <h2>Marriott · Hilton · IHG</h2>
+
+    <h3 style="margin-top:1em;">Roma</h3>
+    <table>
+      <tr><th>Cadena</th><th>Hotel</th><th>Ubicación</th></tr>
+      <tr><td>Hilton</td><td class="rec">DoubleTree by Hilton Hotel Rome Monti <span class="pick">Recomendado</span></td><td>A pasos del Coliseo/Monti</td></tr>
+      <tr><td>Marriott</td><td>Rome Marriott Grand Hotel Flora</td><td>Via Veneto</td></tr>
+      <tr><td>IHG</td><td>Hotel Indigo Rome - St. George</td><td>Via Giulia, cerca de Piazza Navona/Vaticano</td></tr>
+    </table>
+    <div class="valuebox">💡 Entre las 3 cadenas, el DoubleTree Hilton Rome Monti sigue siendo la recomendación más sólida por ubicación — a pasos del Coliseo y el barrio de Monti.</div>
+
+    <h3 style="margin-top:1.4em;">Sorrento / Nápoles</h3>
+    <table>
+      <tr><th>Cadena</th><th>Hotel</th><th>Ubicación</th></tr>
+      <tr><td>Hilton</td><td class="rec">Hilton Sorrento Palace <span class="pick">Recomendado si priorizan Hilton</span></td><td>Sorrento, vista a la bahía</td></tr>
+      <tr><td>Marriott</td><td>Renaissance Naples Hotel Mediterraneo</td><td>Nápoles ciudad, frente al mar</td></tr>
+      <tr><td>IHG</td><td>Crowne Plaza Naples</td><td>Nápoles ciudad</td></tr>
+    </table>
+    <div class="valuebox">💡 Sorrento solo tiene cobertura Hilton entre las 3 cadenas — para Marriott o IHG la base sería Nápoles ciudad en vez de Sorrento. El Hilton Sorrento Palace es un resort grande frente a la bahía; el Renaissance Naples queda en la ciudad, frente al mar.</div>
+
+    <h3 style="margin-top:1.4em;">Florencia</h3>
+    <table>
+      <tr><th>Cadena</th><th>Hotel</th><th>Ubicación</th></tr>
+      <tr><td>Marriott</td><td class="rec">AC Hotel by Marriott Firenze <span class="pick">Recomendado</span></td><td>Moderno, bien ubicado</td></tr>
+      <tr><td>IHG</td><td>InterContinental Florence</td><td>A orillas del río Arno</td></tr>
+      <tr><td>Hilton</td><td>Hilton Florence Metropole</td><td>Fuera del centro histórico (tranvía/taxi)</td></tr>
+    </table>
+  </section>
+
+  <section id="reservas">
+    <span class="subtitle-tag">Para no perdernos nada</span>
+    <h2>Calendario de reservas y tips prácticos</h2>
+    <table>
+      <tr><th>Cuándo reservar</th><th>Qué reservar</th></tr>
+      <tr><td>3+ meses antes</td><td>Tour Scavi del Vaticano (solicitud por correo a la Oficina de Excavaciones)</td></tr>
+      <tr><td>2-3 meses antes</td><td>Vuelos internacionales, hoteles boutique (se agotan), Corredor Vasari (en cuanto abra la venta)</td></tr>
+      <tr><td>4-8 semanas antes</td><td>Coliseo Subterráneo + Piso de Arena, entrada temprana al Vaticano, guía privado de Pompeya</td></tr>
+      <tr><td>3-4 semanas antes</td><td>Galería Uffizi (entrada/guía), trenes de alta velocidad</td></tr>
+      <tr><td>2-4 semanas antes</td><td>Domus Aurea (confirmar fines de semana disponibles), guía de Ostia Antica</td></tr>
+      <tr><td>1-2 semanas antes</td><td>Restaurantes con cupo limitado (Roscioli, Armando al Pantheon)</td></tr>
+    </table>
+    <ul class="plain">
+      <li>El itinerario asume buena resistencia física para caminar — aun así, conviene dejar tardes libres los días de traslado.</li>
+      <li>Reservas con "ventanas de apertura" (Corredor Vasari, Tour Scavi) cambian de política con el tiempo — reconfirmar el proceso exacto 1-2 meses antes.</li>
+      <li>En la versión compacta, el día 5-6 (Nápoles→Florencia el mismo día) es el más cargado — si se siente muy apurado una vez fijadas las fechas reales, vale la pena sacrificar Herculano por completo.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>Plan de viaje armado con investigación en vivo (26-27 dic 2026). Itinerario día a día completo (con horarios y detalles de reserva) en los documentos "Itinerario Detallado" de esta misma carpeta.</footer>
+
+</body>
+</html>
